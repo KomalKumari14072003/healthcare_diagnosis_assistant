@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "aeologic-ai",
+    "aeologic-ai": "aeologic-ai"
+  },
+  "targets": {},
+  "etags": {}
+}

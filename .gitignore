@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+*.local
+
+# Ignore Firebase debug logs
+firebase-debug.log
+
+# Ignore node modules (agar aage use ho)
+node_modules/
+
+# Ignore dataset or large files
+data/
+*.tar.gz
